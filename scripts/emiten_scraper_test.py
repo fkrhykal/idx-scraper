@@ -1,4 +1,4 @@
-from emiten_scrapper import get_emitens
+from emiten_scraper import get_emitens
 
 def test_get_emitens():
     length = 3
