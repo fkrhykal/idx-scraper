@@ -1,7 +1,6 @@
 from cloudscraper import CloudScraper
 from typing import TypedDict, List, Literal
 
-
 class Emiten(TypedDict):
     Alamat: str
     BAE: str
@@ -38,12 +37,9 @@ class GetEmitensResponse(TypedDict):
     recordsTotal: int
     data: List[Emiten]
 
-
 type EmitenType = Literal["os", "s", "o"]
 
-
 type Language = Literal["id", "en"]
-
 
 def get_emitens(
         cloudscraper = CloudScraper(),
