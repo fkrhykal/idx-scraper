@@ -1,0 +1,102 @@
+{
+    "General": {
+        "Agriculture": [
+            "Crops",
+            "Plantation",
+            "Animal Husbandry",
+            "Fishery",
+            "Forestry",
+            "Others"
+        ],
+        "Mining": [
+            "Coal Mining",
+            "Crude Petroleum & Natural Gas Production",
+            "Metal and Mineral Mining",
+            "Land / Stone Quarrying",
+            "Others"
+        ],
+        "Basic Industry and Chemicals": [
+            "Cement",
+            "Ceramics, Glass, Porcelain",
+            "Metal and Allied Products",
+            "Chemicals",
+            "Plastics & Packaging",
+            "Animal Feed",
+            "Wood Industries",
+            "Pulp & Paper",
+            "Others"
+        ],
+        "Miscellaneous Industry": [
+            "Machinery and Heavy Equipment",
+            "Automotive and Components",
+            "Textile, Garment",
+            "Footwear",
+            "Cable",
+            "Electronics",
+            "Others"
+        ],
+        "Consumer Goods Industry": [
+            "Food and Beverages",
+            "Tobacco Manufacturers",
+            "Pharmaceuticals",
+            "Cosmetics and Household",
+            "Houseware",
+            "Others"
+        ],
+        "Trade, Services & Investment": [
+            "Wholesale (Durable & Non-Durable Goods)",
+            "Retail Trade",
+            "Tourism, Restaurant and Hotel",
+            "Advertising, Printing and Media",
+            "Healthcare",
+            "Computer and Services",
+            "Investment Company",
+            "Others"
+        ]
+    },
+    "Property": {
+        "Property, Real Estate and Building Construction": [
+            "Property and Real Estate",
+            "Building Construction",
+            "Others"
+        ]
+    },
+    "Infrastructure": {
+        "Infrastructure, Utilities and Transportation": [
+            "Energy",
+            "Toll Road, Airport, Harbor and Allied Products",
+            "Telecommunication",
+            "Transportation",
+            "Non Building Construction",
+            "Others"
+        ]
+    },
+    "Financial and Sharia": {
+        "Finance": [
+            "Bank",
+            "Financial Institution",
+            "Securities Company",
+            "Insurance"
+        ]
+    },
+    "Securities": {
+        "Finance": [
+            "Securities Company"
+        ]
+    },
+    "Insurance": {
+        "Finance": [
+            "Insurance"
+        ]
+    },
+    "Collective Investment Contract": {
+        "Finance": [
+            "Investment Fund / Mutual Fund"
+        ]
+    },
+    "According to Business Nature": {
+        "Finance": [
+            "Others"
+        ]
+    }
+}

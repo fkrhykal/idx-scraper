@@ -1,0 +1,178 @@
+{
+    "General": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "1210000",
+            "Liquidity": "1220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "1311000",
+                "Before Tax": "1321000"
+            },
+            "By Nature": {
+                "After Tax": "1321000",
+                "Before Tax": "1322000"
+            }
+        },
+        "Statement of Changes in Equity": "1410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "1510000",
+            "Inderect Method": "N/A"
+        }
+    },
+    "Property": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "2210000",
+            "Liquidity": "2220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "2311000",
+                "Before Tax": "2321000"
+            },
+            "By Nature": {
+                "After Tax": "2321000",
+                "Before Tax": "2322000"
+            }
+        },
+        "Statement of Changes in Equity": "2410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "2510000",
+            "Inderect Method": "N/A"
+        }
+    },
+    "Infrastructure": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "3210000",
+            "Liquidity": "3220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "3311000",
+                "Before Tax": "3321000"
+            },
+            "By Nature": {
+                "After Tax": "3321000",
+                "Before Tax": "3322000"
+            }
+        },
+        "Statement of Changes in Equity": "3410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "3510000",
+            "Inderect Method": "N/A"
+        }
+    },
+    "Financial and Sharia": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "N/A",
+            "Liquidity": "4220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "N/A",
+                "Before Tax": "N/A"
+            },
+            "By Nature": {
+                "After Tax": "4321000",
+                "Before Tax": "4322000"
+            }
+        },
+        "Statement of Changes in Equity": "4410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "4510000",
+            "Inderect Method": "N/A"
+        }
+    },
+    "Securities": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "N/A",
+            "Liquidity": "5220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "5311000",
+                "Before Tax": "5321000"
+            },
+            "By Nature": {
+                "After Tax": "N/A",
+                "Before Tax": "N/A"
+            }
+        },
+        "Statement of Changes in Equity": "4410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "4510000",
+            "Inderect Method": "N/A"
+        }
+    },
+    "Insurance": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "N/A",
+            "Liquidity": "6220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "N/A",
+                "Before Tax": "N/A"
+            },
+            "By Nature": {
+                "After Tax": "6312000",
+                "Before Tax": "6322000"
+            }
+        },
+        "Statement of Changes in Equity": "6410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "6510000",
+            "Inderect Method": "N/A"
+        }
+    },
+    "Collective Investment Contract": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "N/A",
+            "Liquidity": "7220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "N/A",
+                "Before Tax": "N/A"
+            },
+            "By Nature": {
+                "After Tax": "7312000",
+                "Before Tax": "7322000"
+            }
+        },
+        "Statement of Changes in Equity": "7410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "7510000",
+            "Inderect Method": "7520000"
+        }
+    },
+    "Financing": {
+        "DEI": "1000000",
+        "Statement of Financial Position": {
+            "Curent and Non-current": "N/A",
+            "Liquidity": "8220000"
+        },
+        "Statement of Comprehensive Income": {
+            "By Function": {
+                "After Tax": "N/A",
+                "Before Tax": "N/A"
+            },
+            "By Nature": {
+                "After Tax": "8312000",
+                "Before Tax": "8322000"
+            }
+        },
+        "Statement of Changes in Equity": "8410000",
+        "Statement of Cash Flow": {
+            "Direct Method": "8510000",
+            "Inderect Method": "N/A"
+        }
+    }
+}
