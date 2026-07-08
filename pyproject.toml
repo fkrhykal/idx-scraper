@@ -5,8 +5,15 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
     "cloudscraper>=1.2.71",
     "ipykernel>=7.3.0",
+    "lxml>=6.1.1",
     "polars>=1.41.2",
+    "pytest>=9.1.0",
+]
+
+[dependency-groups]
+dev = [
     "pytest>=9.1.0",
 ]

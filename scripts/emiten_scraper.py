@@ -42,11 +42,11 @@ type EmitenType = Literal["os", "s", "o"]
 type Language = Literal["id", "en"]
 
 def get_emitens(
-        cloudscraper = CloudScraper(),
         emiten_type: EmitenType = "s",
         start: int = 0,
         length: int = 10,
-        lang: Language = "en"
+        lang: Language = "en",
+        cloudscraper: CloudScraper = CloudScraper(),
     ) -> GetEmitensResponse:
     url = f"https://www.idx.co.id/primary/ListedCompany/GetCompanyProfiles?emitenType={emiten_type}&start={start}&length={length}&lang={lang}"
     response = cloudscraper.get(url)

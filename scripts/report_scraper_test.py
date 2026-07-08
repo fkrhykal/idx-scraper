@@ -5,12 +5,13 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from io import BytesIO
 
 class MemoryIXBLStorage(IXBRLStorage):
-    def store(self, emiten_code, report_year, report_type, report_periode, content):
+    def store(self, emiten_code: str, report_year: str, report_type: str, report_periode: str, content: bytes) -> str:
         self.emiten_code = emiten_code
         self.report_year = report_year
         self.report_type = report_type
         self.report_periode = report_periode
         self.content = content
+        return f'{emiten_code}_{report_year}_{report_periode}_{report_type}'
 
 def test_get_financial_reports():
     res = get_financial_reports("BBCA")

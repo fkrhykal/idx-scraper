@@ -105,7 +105,7 @@ def get_ixbrl_attachment(attachments: List[Attachment]) -> Attachment | None:
         if is_xbrl(attachment):
             return attachment
     
-def download_ixbrl(attachment: Attachment, storage: IXBRLStorage, cloudscraper = CloudScraper()):
+def download_ixbrl(attachment: Attachment, storage: IXBRLStorage, cloudscraper: CloudScraper = CloudScraper()):
     if not is_xbrl(attachment):
         raise Exception("attachment is not inlineXBRL file")
     url = f'https://www.idx.co.id/{attachment["File_Path"]}'
